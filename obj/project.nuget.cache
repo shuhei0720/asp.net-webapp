@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "hIskhAADlus=",
+  "dgSpecHash": "WShrttXdw1Y=",
   "success": true,
-  "projectFilePath": "C:\\Users\\user\\Desktop\\myWebApp\\myWebApp.csproj",
+  "projectFilePath": "/workspaces/asp.net-webapp/myWebApp.csproj",
   "expectedPackageFiles": [],
   "logs": []
 }
